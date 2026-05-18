@@ -1,0 +1,71 @@
+\author{Autor}
+\title{Kurs - Uni\\Vorlesungsnotizen}
+
+\hypersetup{
+	colorlinks=true,
+	linkcolor=blue,
+	filecolor=magenta,      
+	urlcolor=cyan,
+	citecolor=lime!50!black,
+	filecolor=red,
+    pdftitle={\thetitle},
+    pdfauthor={\theauthor},
+}
+%\addbibresource{} %Bibliographiedateien laden
+\addbibresource{Quellen.bib}
+
+\geometry{a4paper, left=25mm, right=25mm, top=25mm, bottom=25mm}
+
+% Alternative titles
+% - Metric Analysis for Crystalls using Density of States Plots
+\date{\today}
+\lhead{\thedate}
+\lhead{\thetitle}
+
+\usetikzlibrary{patterns}
+\usetikzlibrary{3d}
+\pagestyle{plain}
+\allowdisplaybreaks
+\makeindex[title=Index,intoc
+,options= -s Index-Formatierung.ist
+]
+% function for multiple white spaces
+\newcommand{\ws}[1]{% ws steht für white spaces
+  \ifnum#1>0
+    \foreach \i in {1,...,#1}{\;}%
+  \fi
+}
+
+\definecolor{codegreen}{rgb}{0,0.6,0}
+\definecolor{codegray}{rgb}{0.5,0.5,0.5}
+\definecolor{codepurple}{rgb}{0.58,0,0.82}
+\definecolor{backcolour}{rgb}{0.95,0.95,0.92}
+
+\lstdefinestyle{mystyle}{
+    backgroundcolor=\color{backcolour},   
+    commentstyle=\color{codegreen},
+    keywordstyle=\color{magenta},
+    numberstyle=\tiny\color{codegray},
+    stringstyle=\color{codepurple},
+    basicstyle=\ttfamily\footnotesize,
+    breakatwhitespace=false,         
+    breaklines=true,                 
+    captionpos=b,                    
+    keepspaces=true,                 
+    numbers=left,                    
+    numbersep=5pt,                  
+    showspaces=false,                
+    showstringspaces=false,
+    showtabs=false,                  
+    tabsize=2
+}
+
+\lstset{style=mystyle}
+
+\AtBeginBibliography{%
+  \raggedright
+  \sloppy
+}
+
+% \setlength{\LTpre}{0pt}
+% \setlength{\LTpost}{0pt}

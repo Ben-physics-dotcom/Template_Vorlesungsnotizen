@@ -1,0 +1,24 @@
+\documentclass[10pt,oneside]{book}
+
+\input{Einstellungen/Pakete}
+\input{Einstellungen/Kommandos}
+\input{Einstellungen/Einstellungsdatei}
+
+\begin{document}
+    \renewcommand{\abstractname}{Abstract}
+    \input{Einstellungen/Titelseite} % Titelseite
+    
+    \pagenumbering{Roman} % große römische Zahlen
+    
+    \tableofcontents % Inhaltsverzeichnis
+    \listoffigures % Abbildungsverzeichnis
+    \listoftables % Tabellenverzeichnis
+
+    \input{Einstellungen/Akronyme} % Abkürzungen
+    \newpage
+    \pagenumbering{arabic} % arabische Zahlen
+    \input{Notizen/Orga_notizen}
+
+    % Appendix
+    \input{Notizen/Appendix/Appendix_orga}
+\end{document}
