@@ -20,5 +20,15 @@
     \input{Notizen/Orga_notizen}
 
     % Appendix
+    \newpage
+    \appendix
+    \pagenumbering{Alph}
+    \printindex
     \input{Notizen/Appendix/Appendix_orga}
+    \newpage
+    \printbibliography[
+        heading=bibintoc,
+        title={Quellen}
+    ]
+    
 \end{document}
